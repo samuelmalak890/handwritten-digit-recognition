@@ -1,0 +1,18 @@
+{
+    "project": "Handwritten Digit Recognition",
+    "dataset": "MNIST (Keras)",
+    "model": "CNN",
+    "best_validation_accuracy": 0.9934999942779541,
+    "best_validation_epoch": 9,
+    "test_accuracy": 0.9940000176429749,
+    "test_loss": 0.025083471089601517,
+    "incorrect_predictions": 60,
+    "training_duration_seconds": 54.46011543273926,
+    "python_version": "3.13.16",
+    "tensorflow_version": "2.21.0",
+    "gpu_devices": [
+        "/physical_device:GPU:0",
+        "/physical_device:GPU:1"
+    ],
+    "model_parameters": 897802
+}
